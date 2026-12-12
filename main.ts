@@ -1,3 +1,4 @@
+// Some thresholds are crossed best with unhurried footsteps.
 // A tiny lantern left burning beside a very ordinary doorway.
 // It asks for nothing except a moment before the next room opens.
 import { mkdirSync, writeFileSync } from "node:fs";
